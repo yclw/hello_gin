@@ -1,0 +1,41 @@
+# 源代码（不需要，只打包编译后的二进制）
+*.go
+go.mod
+go.sum
+internal/
+main.go
+
+# Git 相关
+.git
+.gitignore
+
+# IDE 相关
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# 操作系统相关
+.DS_Store
+Thumbs.db
+
+# Docker 相关
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# 文档和说明
+README.md
+LICENSE
+*.md
+
+# 临时文件和日志
+tmp/
+temp/
+*.tmp
+*.log
+
+# 环境变量文件
+.env
+.env.*
